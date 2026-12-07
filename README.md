@@ -1,25 +1,17 @@
-# Portfolio
+# Vimal Roshan G — Portfolio
 
-A static portfolio site for Vimal Roshan G.
+A static portfolio for Vimal Roshan G, an Artificial Intelligence and Data Science student.
 
-## Deploy
+## Local preview
 
-This project is ready to deploy as a static site on any host that serves files from the repository root, such as GitHub Pages, Netlify, or Vercel.
-
-### Requirements
-
-- Keep `index.html` at the project root
-- Ensure `profile-photo.png` remains in the same folder
-- No build step is required
-
-### Example
-
-For GitHub Pages, publish the repository root directly from the `main` branch.
-
-For local preview:
+The site has no build step or package dependencies. From the repository root, run:
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in a browser.
+Then open `http://localhost:8000`.
+
+## GitHub Pages
+
+Keep `index.html`, `style.css`, `script.js`, and `profile-photo.png` at the repository root. The site uses relative asset paths and can be published directly from the `main` branch in GitHub Pages settings.
